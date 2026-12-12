@@ -27,7 +27,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | Time limit | 45 min |
 | Passing score | 700 / 1000 |
 | Format | Multiple choice & more |
-| Exam fee |  (US; varies by country) |
+| Exam fee | $99 (US; varies by country) |
 | Valid for | Does not expire |
 
 Exam details change. Always confirm them in the official [Study guide for Exam AB-900: Microsoft 365 Copilot and Agent Administration Fundamentals (Microsoft Learn)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900) from Microsoft.
